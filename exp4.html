@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loan Application Portal</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f8;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background-color: white;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 30px;
+      margin-right: 10px;
+    }
+
+    .logo span {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links li {
+      font-size: 14px;
+      cursor: pointer;
+      position: relative;
+      padding-bottom: 5px;
+    }
+
+    .nav-links li:hover {
+      color: #000066;
+    }
+
+    .nav-links .active {
+      font-weight: bold;
+      color: #000066;
+    }
+
+    .nav-links .active::after {
+      content: '';
+      width: 100%;
+      height: 2px;
+      background: red;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px 80px;
+    }
+
+    .login-box {
+      background-color: #eaf0f6;
+      padding: 40px;
+      width: 400px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .login-box h2 {
+      text-align: center;
+      color: teal;
+      margin-bottom: 30px;
+    }
+
+    .login-box label {
+      display: block;
+      margin-top: 20px;
+      font-size: 13px;
+      color: #444;
+    }
+
+    .login-box input[type="text"],
+    .login-box input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-bottom: 2px solid #00bcd4;
+      outline: none;
+      background: transparent;
+      font-size: 14px;
+    }
+
+    .options {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 15px;
+      font-size: 12px;
+    }
+
+    .login-box button {
+      width: 100%;
+      margin-top: 25px;
+      padding: 12px;
+      background: #35dcfde5;
+      border: none;
+      color: black;
+      font-weight: bold;
+      font-size: 14px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .image-box img {
+      max-width: 500px;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <div class="logo">
+      <img src="https://www.vhv.rs/dpng/d/482-4825355_finance-icon-apply-for-a-loan-png-transparent.png">
+      <span>Fast Loan Application Portal</span>
+    </div>
+    <ul class="nav-links">
+      <li class="active">Home</li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#career">Career</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <div class="login-box">
+      <h2>WELCOME</h2>
+      <form>
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="xxxxxxxxxxxxxxxx" />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="••••••••" />
+
+        <div class="options">
+          <label><input type="checkbox"> Remember</label>
+          <a href="#">Forgot Password?</a>
+        </div>
+
+        <button type="submit">SUBMIT</button>
+      </form>
+    </div>
+    <div class="image-box">
+      <img src="https://www.icicibank.com/content/dam/icicibank/india/managed-assets/images/blog/gold-loan-vs-loan-against-property-d.webp">
+    </div>
+  </div>
+
+  <!-- Placeholder sections for navigation links -->
+  <section id="services" style="padding: 60px 80px; background: #fff;">
+    <h2>Our Services</h2>
+    <p>Details about loan consulting, EMI calculators, and customer support.</p>
+  </section>
+
+  <section id="products" style="padding: 60px 80px; background: #f4f6f8;">
+    <h2>Our Products</h2>
+    <p>Personal loans, home loans, vehicle loans and more.</p>
+  </section>
+
+  <section id="career" style="padding: 60px 80px; background: #fff;">
+    <h2>Careers</h2>
+    <p>Join our team and help customers achieve their financial goals.</p>
+  </section>
+
+  <section id="contact" style="padding: 60px 80px; background: #f4f6f8;">
+    <h2>Contact Us</h2>
+    <p>Email: support@loanportal.com | Phone: +91-1234567890</p>
+  </section>
+</body>
+</html>
